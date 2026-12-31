@@ -19,18 +19,11 @@ public class DisableInfoBarChrome {
 		//"enable-automation"
 
 /*This is a Chrome startup switch that Selenium normally adds automatically.
-
 When Chrome starts with this switch, you'll often see:
-
 Chrome is being controlled by automated test software
-
 and websites may detect that the browser is being automated.
-
 excludeSwitches
-
-Tells Chrome:
-
-"Don't use the following startup switches."*/
+Tells Chrome:"Don't use the following startup switches."*/
 		chromeOptions.setExperimentalOption("excludeSwitches",Collections.singletonList("enable-automation"));
 		WebDriver driver =new ChromeDriver(chromeOptions);
 		driver.get("https://www.amazon.in");
